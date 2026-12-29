@@ -356,7 +356,7 @@ fieldset {
 .voltar-ao-topo{
     position: fixed;
     right: 2rem;
-    bottom: 2rem;
+    bottom: 8rem;
     height: 5rem;
     width: 5rem;
     background: white;
