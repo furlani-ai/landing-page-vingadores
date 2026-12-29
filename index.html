@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing page vingadores</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <input type="checkbox" id="close-menu" class="close-menu" aria-label="Close Menu" role="button">
+    <label for="close-menu" class="close-menu-label" title="close menu"></label>
+    <nav class="barra-de-navegação">
+        <p class="titulo-do-site">Vingadores: Doutor Destino</p>
+        <ul class="lista" onclick="getElementById('close-menu').checked = false;">
+            <li class="item-da-lista sem-padding"><a href="#inicio" class="link-navegação">Inicio</a></li>
+            <li class="item-da-lista "><a href="#historia-doom" class="link-navegação">História de Doom</a></li>
+            <li class="item-da-lista"><a href="#tabela-herois" class="link-navegação">Heróis</a></li>
+            <li class="item-da-lista"><a href="#desfecho-vinga" class="link-navegação">Desfecho</a></li>
+            <li class="item-da-lista"><a href="#Top-3" class="link-navegação">Top 3</a></li>
+            <li class="item-da-lista"><a href="#Contact" class="link-navegação">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <section class="main-bg section" id="inicio">
+        <div class="page conteudo">
+            <div class="texto-inicial">
+                <h1>Os Vingadores<br> enfrentarão uma<br> nova ameaça</h1>
+                <p>Doutor Destino (Doom) chega ao MCU<br> dia 17 de dezembro,<br> para o filme<br> derradeiro antes
+                    do<br> Mundo Bélico</p>
+            </div>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Doctor_Doom.jpg/120px-Doctor_Doom.jpg?utm_source=commons.wikimedia.org&utm_campaign=gallery&utm_content=thumbnail"
+                alt="Imagem do Doutor Destino" class="imagem-destino">
+        </div>
+    </section>
+
+    <section class="white-bg section" id="historia-doom">
+        <div class="page">
+            <div class="paragrafro-exibição">
+                <p>Nascido como Victor Von Doom na Latvéria, perdeu seus pais ciganos cedo e uniu genialidade científica
+                    à feitiçaria para tentar salvar a alma da mãe. Após um experimento interdimensional explodir em seu
+                    rosto nos EUA — acidente pelo qual culpa seu rival Reed Richards —, refugiou-se no Tibete e forjou
+                    sua icônica armadura e máscara de ferro. Retornou à terra natal para derrubar o governo tirânico e
+                    assumiu o trono como monarca absoluto da Latvéria.</p>
+            </div>
+            <div class="image-grid">
+                <img class="image-dentro-da-grid" src="./images/austin-chan-ukzHlkoz1IE-unsplash.jpg"
+                    alt="Foto para exibição">
+                <img class="image-dentro-da-grid-2" src="images/clark-tibbs-oqStl2L5oxI-unsplash.jpg"
+                    alt="Foto para exibição">
+                <img class="image-dentro-da-grid" src="./images/matthew-henry-U5rMrSI7Pn4-unsplash.jpg"
+                    alt="Foto para exibição">
+                <img class="image-dentro-da-grid-2" src="./images/patrick-tomasso-Oaqk7qqNh_c-unsplash.jpg"
+                    alt="Foto para exibição">
+
+            </div>
+        </div>
+    </section>
+
+    <section class="blue-bg section" id="tabela-herois">
+        <div class="page column">
+            <div class="paragrafro-exibição">
+                <p>Aqui vai uma tabela de alguns heróis que aparecem no filme:</p>
+            </div>
+            <div class="tabela-vingadores">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Poder principal</th>
+                            <th>Itens</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Thor</td>
+                            <td>Pode usar o poder de raios</td>
+                            <td>Mjonir e Rompe-tormentas</td>
+                        </tr>
+                        <tr>
+                            <td>Shang-Chi</td>
+                            <td>Mestre em artes marciais</td>
+                            <td>Dez Anéis místico-tecnológicos</td>
+                        </tr>
+                        <tr>
+                            <td>Shuri</td>
+                            <td>Força e agilidade sobre-humanas</td>
+                            <td>Traje tecnológico de vibranium</td>
+                        </tr>
+                        <tr>
+                            <td>Reed Richards</td>
+                            <td>Elasticidade corporal e superintelecto</td>
+                            <td>Traje de moléculas instáveis</td>
+                        </tr>
+                        <tr>
+                            <td>Wolverine</td>
+                            <td>Fator de cura e sentidos</td>
+                            <td>Esqueleto e garras de adamantium</td>
+                        </tr>
+                        <tr>
+                            <td>Gambit</td>
+                            <td>Carga cinética em objetos</td>
+                            <td>Bastão bo e cartas explosivas</td>
+                        </tr>
+                        <tr>
+                            <td>Loki</td>
+                            <td>Magia e manipulação temporal</td>
+                            <td>Trono da Árvore Multiversal</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3" rowspan="2">Teste lorem impsum dolor aimet</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </section>
+    <section class="main-bg section" id="desfecho-vinga">
+        <div class="desfecho-do-filme page">
+            <h1>O desfecho do filme</h1>
+            <p>O desfecho de Vingadores: Doutor Destino termina com a vitória absoluta de Victor Von Doom e a destruição
+                completa do multiverso.
+                Durante a batalha final em Doomstadt, Thor e Steve Rogers invadem o trono para impedir a colisão entre
+                as realidades da Terra-616 e da Terra-828.
+                Thor quebra a máscara do vilão, mas hesita ao ver o rosto desfigurado de Tony Stark por baixo, acabando
+                morto pelo ataque implacável de Destino.
+                Considerado indigno de erguer o Mjolnir, Steve Rogers assiste impotente enquanto o vilão sacrifica o
+                jovem James Rogers para concluir seu feitiço.
+                Com as barreiras dimensionais em colapso, Victor usa a energia de heróis capturados, como a Feiticeira
+                Escarlate e o Sentinela, para fundir os restos dos mundos.
+                Nasce assim o Mundo Bélico, um planeta único governado com mão de ferro pelo agora supremo Deus
+                Imperador Destino.
+                Trajando um manto branco, ele comanda um Quarteto Fantástico com as memórias apagadas, incluindo uma
+                sombria Sue Storm e um Reed Richards submisso.
+                Enquanto Steve Rogers é exilado e jogado como o Nômade em uma arena gladiatorial, a desesperança parece
+                tomar conta de toda a existência.
+                Nos instantes finais, porém, uma cápsula cai nos destroços revelando uma variante intacta de Tony Stark.
+                O filme encerra preparando o terreno para Guerras Secretas, deixando a última centelha de rebelião acesa
+                contra o reinado de Destino.
+            </p>
+        </div>
+    </section>
+    <section class="white-bg section" id="Top-3">
+        <div class="page grid-one-content">
+            <div class="introduçao-grid-paragrafo">
+                <h2>Top 3</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda quos quasi est voluptates nulla
+                    sint! Earum quo ullam,</p>
+            </div>
+            <div class="grid-paragrafo">
+                <article>
+                    <h3>Teste 1</h3>
+                    <p>Nas profundezas do oceano, correntes frias transportam nutrientes essenciais de uma região a
+                        outra do
+                        planeta.</p>
+                </article>
+                <article>
+                    <h3>Teste 2</h3>
+                    <P>Na programação, um algoritmo bem escolhido pode reduzir o tempo de processamento de horas para
+                        frações de segundo.</P>
+                </article>
+                <article>
+                    <h3>Teste 3</h3>
+                    <p>Estruturas de dados organizadas descartam caminhos inválidos cedo, tornando tarefas complexas
+                        rápidas
+                        e previsíveis.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section class="blue-bg section" id="Contact">
+        <div class="page">
+            <div class="paragrafo-antes-form">
+                <h2>Envie mensagens para mim!</h2>
+                <p>Coloque algumas informações suas no campo abaixo para sabermos quem enviou a mensagem, para eu saber
+                    o que pode ser
+                    melhorado,
+                    e também saber o que já está bom.</p>
+            </div>
+            <form class="form-contact">
+                <div class="preencher">
+                    <label for="email">Digite seu E-mail:</label>
+                    <input id="email" type="email" name="email" placeholder="Ex.: capitaoamerica@email.com"
+                        class="preencher">
+                </div>
+
+                <div class="preencher">
+                    <label for="nome">Digite seu nome e sobrenome:</label>
+                    <input id="nome" type="text" name="nome e sobrenome" placeholder="Ex.: Tony Stark"
+                        class="preencher">
+                </div>
+
+                <div class="mensage-space">
+                    <label for="caixa-de-texto">Digite sua mensagem:</label>
+                    <textarea id="caixa-de-texto" type="textbox" name="mensagem"
+                        placeholder="Digite aqui sua mensagem"></textarea>
+                </div>
+                <button class="botao-mensagem" type="submit">Enviar mensagem</button>
+            </form>
+        </div>
+    </section>
+    <footer class="main-bg foot-pe">
+        <div class="pe">
+            <h3>Feito com esforço por Rafael Vasconcelos Furlani</h3>
+            <a href="#inicio" class="voltar-ao-topo" title="voltar-ao-topo">➤</a>
+        </div>
+    </footer>
+</body>
+
+</html>
