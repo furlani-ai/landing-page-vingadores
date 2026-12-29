@@ -372,9 +372,6 @@ fieldset {
 }
 
 @media (max-width: 800px) {
-    .imagem-destino{
-        height: auto;
-    }
     .barra-de-navegação {
         bottom: 0;
         align-items: center;
@@ -453,4 +450,10 @@ fieldset {
         padding: 1rem 0;
     }
     
+}
+
+@media (max-width: 1000px) {
+    .imagem-destino{
+        height: auto;
+    }
 }
